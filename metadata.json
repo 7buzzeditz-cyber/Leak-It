@@ -1,0 +1,6 @@
+{
+  "name": "Leak It Student",
+  "description": "A secure, serverless student whistleblower platform dedicated to exposing education quality issues, grading scams, and exam leaks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,8 @@
+{
+  "appId": "it.leak.student.app",
+  "appName": "Leak It Student",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
